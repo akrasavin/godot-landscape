@@ -1,0 +1,9 @@
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+.sconsign*.dblite
+__pycache__/
+godot-cpp/gen/
+godot-cpp/bin/

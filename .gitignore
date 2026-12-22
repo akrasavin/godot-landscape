@@ -1,0 +1,11 @@
+.godot/
+*.translation
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+.sconsign.dblite
+__pycache__/
+/addons/landscape/src/godot-cpp/bin/
+/addons/landscape/src/godot-cpp/gen/

@@ -1,0 +1,10 @@
+#!/usr/bin/env python
+# Build with ../build.ps1 (sets up MSVC and checks that the DLL is not in use).
+outdir = ARGUMENTS.pop("outdir", "../bin").replace("\\", "/")
+env = SConscript("godot-cpp/SConstruct")
+env.Append(CPPPATH=["."])
+lib = env.SharedLibrary(
+    outdir + "/landscape{}{}".format(env["suffix"], env["SHLIBSUFFIX"]),
+    source=Glob("*.cpp"),
+)
+Default(lib)

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.dll binary
+*.png binary
+*.webp binary
+*.exr binary
+*.r16 binary
+*.raw binary
+*.res binary

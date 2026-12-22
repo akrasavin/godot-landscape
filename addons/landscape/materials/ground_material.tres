@@ -1,0 +1,73 @@
+[gd_resource type="LandscapeMaterial" format=3]
+
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/grass_albedo_height.webp" id="1_j4iog"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/grass_normal_roughness.webp" id="2_wiu5w"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/rock_albedo_height.webp" id="3_mdquq"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/rock_normal_roughness.webp" id="4_5hfxg"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/sand_albedo_height.webp" id="5_sand"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/sand_normal_roughness.webp" id="6_sand"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/gravel_albedo_height.webp" id="7_gravel"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/gravel_normal_roughness.webp" id="8_gravel"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/mud_albedo_height.webp" id="9_mud"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/mud_normal_roughness.webp" id="10_mud"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/forest_floor_albedo_height.webp" id="11_forest_floor"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/forest_floor_normal_roughness.webp" id="12_forest_floor"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/snow_albedo_height.webp" id="13_snow"]
+[ext_resource type="Texture2D" path="res://addons/landscape/materials/textures/snow_normal_roughness.webp" id="14_snow"]
+
+[sub_resource type="LandscapeLayer" id="LandscapeLayer_ph05c"]
+layer_name = "Grass"
+albedo_height = ExtResource("1_j4iog")
+normal_roughness = ExtResource("2_wiu5w")
+tint = Color(0.62, 0.72, 0.45, 1)
+
+[sub_resource type="LandscapeLayer" id="LandscapeLayer_qe2td"]
+layer_name = "Rock"
+albedo_height = ExtResource("3_mdquq")
+normal_roughness = ExtResource("4_5hfxg")
+tint = Color(0.95, 0.9, 0.85, 1)
+tile_size = 5.0
+triplanar = true
+auto_slope = Vector2(38, 90)
+auto_blend = 8.0
+
+[sub_resource type="LandscapeLayer" id="LandscapeLayer_3ejhk"]
+layer_name = "Dry earth"
+albedo_height = ExtResource("9_mud")
+normal_roughness = ExtResource("10_mud")
+tint = Color(1, 0.8, 0.58, 1)
+tile_size = 2.5
+
+[sub_resource type="LandscapeLayer" id="LandscapeLayer_sand"]
+layer_name = "Sand"
+albedo_height = ExtResource("5_sand")
+normal_roughness = ExtResource("6_sand")
+tile_size = 3.0
+
+[sub_resource type="LandscapeLayer" id="LandscapeLayer_gravel"]
+layer_name = "Gravel"
+albedo_height = ExtResource("7_gravel")
+normal_roughness = ExtResource("8_gravel")
+tile_size = 2.0
+
+[sub_resource type="LandscapeLayer" id="LandscapeLayer_mud"]
+layer_name = "Mud"
+albedo_height = ExtResource("9_mud")
+normal_roughness = ExtResource("10_mud")
+tint = Color(0.6, 0.47, 0.36, 1)
+tile_size = 3.0
+
+[sub_resource type="LandscapeLayer" id="LandscapeLayer_forest_floor"]
+layer_name = "Forest floor"
+albedo_height = ExtResource("11_forest_floor")
+normal_roughness = ExtResource("12_forest_floor")
+tile_size = 2.5
+
+[sub_resource type="LandscapeLayer" id="LandscapeLayer_snow"]
+layer_name = "Snow"
+albedo_height = ExtResource("13_snow")
+normal_roughness = ExtResource("14_snow")
+tile_size = 4.0
+
+[resource]
+layers = Array[LandscapeLayer]([SubResource("LandscapeLayer_ph05c"), SubResource("LandscapeLayer_qe2td"), SubResource("LandscapeLayer_3ejhk"), SubResource("LandscapeLayer_sand"), SubResource("LandscapeLayer_gravel"), SubResource("LandscapeLayer_mud"), SubResource("LandscapeLayer_forest_floor"), SubResource("LandscapeLayer_snow")])
